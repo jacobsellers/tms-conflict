@@ -1,0 +1,13 @@
+figs/
+fits/
+
+all_dat.csv
+filtered_dat.csv
+sub_task_info.csv
+
+*.pdf
+clean_dat.ipynb
+fit_model.ipynb
+fit_model2.ipynb
+
+__pycache__
